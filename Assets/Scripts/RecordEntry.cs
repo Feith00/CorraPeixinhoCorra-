@@ -1,8 +1,7 @@
 using System;
-using UnityEngine;
 
-[Serializable]
-public class RecordEntry : MonoBehaviour
+[System.Serializable]
+public class RecordEntry
 {
     public string nome;
     public int pontuacao;

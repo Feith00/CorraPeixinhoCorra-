@@ -51,7 +51,7 @@ public class RecordManager : MonoBehaviour
         Debug.Log("Ranking salvo em: " + CaminhoArquivo);
     }
 
-    private void CarregarRanking()
+    public void CarregarRanking()
     {
         Debug.Log("Caminho do arquivo: " + CaminhoArquivo);
 

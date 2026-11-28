@@ -10,7 +10,7 @@ public class RegistrarRecorde : MonoBehaviour
 
     private void Awake()
     {
-        player = GetComponent<PlayerScript>();
+       player = GetComponentInParent<PlayerScript>();
     }
 
     public void RegistrarPontuacaoFinal()
@@ -24,13 +24,14 @@ public class RegistrarRecorde : MonoBehaviour
             return;
         }
 
-        // Procura o LeaderboardManager na cena
-        leaderboard = FindFirstObjectByType<RecordManager>();
+       // Procura mesmo se o objeto estiver desativado na cena
+        leaderboard = FindFirstObjectByType<RecordManager>(FindObjectsInactive.Include);
 
+        // Se não existir nenhum RecordManager na cena da partida, cria um na hora para salvar o arquivo
         if (leaderboard == null)
         {
-            Debug.LogWarning("LeaderboardManager não encontrado!");
-            return;
+            GameObject obj = new GameObject("RecordManager_Temp");
+            leaderboard = obj.AddComponent<RecordManager>();
         }
 
         // Recupera o nome salvo antes da partida

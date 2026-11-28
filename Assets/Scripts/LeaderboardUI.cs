@@ -8,16 +8,27 @@ public class LeaderboardUI : MonoBehaviour
 
     private RecordManager records;
 
-    private void OnEnable()
+     private void OnEnable()
     {
-        records = FindFirstObjectByType<RecordManager>();
-        AtualizarRanking();
-    }
+        records = FindFirstObjectByType<RecordManager>(FindObjectsInactive.Include);
 
+        if (records != null)
+        {
+            records.CarregarRanking(); // Garante que leu os dados mais recentes do disco
+            AtualizarRanking();
+        }
+        else
+        {
+            Debug.LogError("[LeaderboardUI] Nenhum RecordManager encontrado na cena!");
+        }
+    }
     public void AtualizarRanking()
     {
-        if (records == null)
+       if (records == null)
+        {
+            Debug.LogError("[LeaderboardUI] RecordManager não encontrado na cena!");
             return;
+        }
 
         string texto = "";
 

@@ -325,7 +325,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -860,7 +860,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -5938385990123465636, guid: 5684cbe5838fa8a4f8810e75729bbcbc, type: 3}
+  m_Sprite: {fileID: -5938385990123465636, guid: 05fbd390f3f7a6d46ab95c32329e24b5, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -3336,7 +3336,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1292852582
 RectTransform:
   m_ObjectHideFlags: 0
@@ -5085,7 +5085,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -5938385990123465636, guid: 5684cbe5838fa8a4f8810e75729bbcbc, type: 3}
+  m_Sprite: {fileID: -5938385990123465636, guid: 05fbd390f3f7a6d46ab95c32329e24b5, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1

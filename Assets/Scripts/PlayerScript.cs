@@ -291,7 +291,16 @@ public class PlayerScript : MonoBehaviour
         if (isDead) yield break;
         isDead = true;
 
-        GetComponent<RegistrarRecorde>()?.RegistrarPontuacaoFinal();
+        RegistrarRecorde registrador = GetComponentInChildren<RegistrarRecorde>();
+        if (registrador != null)
+        {
+            registrador.RegistrarPontuacaoFinal();
+        }
+        else
+        {
+            Debug.LogWarning($"[PlayerScript] O componente RegistrarRecorde não foi encontrado em {gameObject.name}!");
+        }
+
 
         rb.linearVelocity = Vector2.zero;
         movement = Vector2.zero;
