@@ -18,6 +18,18 @@ public class PlayerScript : MonoBehaviour
             minhaPontuacaoUI.VincularJogador(this);
     }
 
+    public void ConfigurarCor(Color novaCor)
+    {
+        if (sprite == null)
+            sprite = GetComponent<SpriteRenderer>();
+
+        if (sprite != null)
+        {
+            sprite.color = novaCor;
+            corOriginalSprite = novaCor; // Garante que o flash do Dash volte para essa cor!
+        }
+    }
+
     [Header("Controles Individuais")]
     public KeyCode teclaCima = KeyCode.W;
     public KeyCode teclaBaixo = KeyCode.S;

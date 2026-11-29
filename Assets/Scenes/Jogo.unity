@@ -1963,7 +1963,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.2090857, g: 1, b: 0, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -2568,7 +2568,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 0.033018887, b: 0.10290576, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -4440,7 +4440,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0, g: 0.36588287, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -5117,6 +5117,7 @@ MonoBehaviour:
   prefabPeixe: {fileID: 4819282069895802369, guid: 048f19c7c5f0fe2478fbda78724af90f, type: 3}
   jogadores:
   - nome: P1
+    corPeixe: {r: 1, g: 1, b: 1, a: 1}
     pontoSpawn: {fileID: 1403626427}
     painelHUD: {fileID: 303165348}
     coracoesHUD:
@@ -5130,6 +5131,7 @@ MonoBehaviour:
     direita: 100
     dash: 32
   - nome: P2
+    corPeixe: {r: 1, g: 0, b: 0, a: 1}
     pontoSpawn: {fileID: 148384258}
     painelHUD: {fileID: 1978418806}
     coracoesHUD:
@@ -5143,6 +5145,7 @@ MonoBehaviour:
     direita: 275
     dash: 305
   - nome: P3
+    corPeixe: {r: 0.28778625, g: 1, b: 0, a: 1}
     pontoSpawn: {fileID: 1326014175}
     painelHUD: {fileID: 1385670848}
     coracoesHUD:
@@ -5156,6 +5159,7 @@ MonoBehaviour:
     direita: 108
     dash: 112
   - nome: P4
+    corPeixe: {r: 0, g: 0.3977437, b: 1, a: 1}
     pontoSpawn: {fileID: 1902730709}
     painelHUD: {fileID: 1990264703}
     coracoesHUD:
@@ -5655,7 +5659,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 0.6479771, b: 0, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1

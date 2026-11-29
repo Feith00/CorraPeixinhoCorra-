@@ -11,6 +11,7 @@ public class MultiplayerManager : MonoBehaviour
     public struct ConfiguracaoJogador
     {
         public string nome;
+        public Color corPeixe;
         public Transform pontoSpawn;
         public GameObject painelHUD;
         public Image[] coracoesHUD;
@@ -78,6 +79,7 @@ public class MultiplayerManager : MonoBehaviour
                     );
 
                     player.ConfigurarUI(jogadores[i].coracoesHUD, jogadores[i].pontosHUD);
+                    player.ConfigurarCor(jogadores[i].corPeixe);
                     jogadoresNaPartida.Add(player);
                 }
             }
