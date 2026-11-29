@@ -35,6 +35,7 @@ public class Perseguidor : MonoBehaviour
     private void Update()
     {
         // --- ESTADO 1: EM KNOCKBACK (VOANDO E GIRANDO) ---
+        ViraSprite();
         if (emKnockback)
         {
             timerKnockback -= Time.deltaTime;
@@ -175,5 +176,20 @@ public class Perseguidor : MonoBehaviour
     private void PararMovimento()
     {
         rb.linearVelocity = Vector2.zero;
+    }
+    void ViraSprite()
+    {
+    Vector3 escalaAtual = transform.localScale;
+
+    if (direcao.x > 0)
+    {
+        
+        transform.localScale = new Vector3(Mathf.Abs(escalaAtual.x), escalaAtual.y, escalaAtual.z);
+    }
+    else if (direcao.x < 0)
+    {
+        
+        transform.localScale = new Vector3(-Mathf.Abs(escalaAtual.x), escalaAtual.y, escalaAtual.z);
+    }
     }
 }
