@@ -8,6 +8,7 @@ public class MenuManager : MonoBehaviour
     [SerializeField] private GameObject painelJogadores;
     [SerializeField] private GameObject painelNome;
     [SerializeField] private GameObject painelRecords;
+    [SerializeField] private GameObject painelCreditos;
 
     private void Start()
     {
@@ -21,6 +22,7 @@ public class MenuManager : MonoBehaviour
         if (painelJogadores != null) painelJogadores.SetActive(false);
         if (painelRecords != null) painelRecords.SetActive(true);
         if (painelNome != null) painelNome.SetActive(false);
+        if (painelCreditos != null) painelCreditos.SetActive(false);
     }
 
     // Conecte este método ao botão "JOGAR" do PainelPrincipal
@@ -30,6 +32,7 @@ public class MenuManager : MonoBehaviour
         if (painelJogadores != null) painelJogadores.SetActive(true);
         if (painelRecords != null) painelRecords.SetActive(false);
         if (painelNome != null) painelNome.SetActive(false);
+        if (painelCreditos != null) painelCreditos.SetActive(false);
     }
 
     // Conecte este método ao botão "VOLTAR" do PainelJogadores
@@ -39,6 +42,7 @@ public class MenuManager : MonoBehaviour
         if (painelJogadores != null) painelJogadores.SetActive(false);
         if (painelRecords != null) painelRecords.SetActive(false);
         if (painelNome != null) painelNome.SetActive(false);
+        if (painelCreditos != null) painelCreditos.SetActive(false);
     }
 
     public void Nomes()
@@ -47,6 +51,15 @@ public class MenuManager : MonoBehaviour
         if (painelJogadores != null) painelJogadores.SetActive(false);
         if (painelRecords != null) painelRecords.SetActive(false);
         if (painelNome != null) painelNome.SetActive(true);
+        if (painelCreditos != null) painelCreditos.SetActive(false);
+    }
+    public void AbrirCreditos()
+    {
+        if (painelPrincipal != null) painelPrincipal.SetActive(false);
+        if (painelJogadores != null) painelJogadores.SetActive(false);
+        if (painelRecords != null) painelRecords.SetActive(false);
+        if (painelNome != null) painelNome.SetActive(false);
+        if (painelCreditos != null) painelCreditos.SetActive(true);
     }
 
     // Conecte este método aos botões 1, 2, 3 e 4 jogadores
